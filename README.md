@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/grafite-audio/.github/e23e4deab3def70f4053777bcdc580c0bd34862d/profile/assets/grafite-logo.png" alt="GRAFITE Audio" width="160">
+  <img src="https://raw.githubusercontent.com/grafite-audio/.github/aabe26ed279988179a41feec856d4526bb9e32b2/profile/assets/components/python.svg" alt="grafite-python component icon" width="120">
 </p>
 
 # grafite-python
+
+Part of the [GRAFITE Audio](https://github.com/grafite-audio) ecosystem.
 
 Python bindings and scripting interface for GRAFITE.
 
